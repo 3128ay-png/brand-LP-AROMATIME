@@ -1,0 +1,259 @@
+@charset "UTF-8";
+/*  スマートフォン（390px〜500px）*/
+@media screen and (max-width: 500px) {
+
+  /* ベース設定 */
+  body {
+    font-size: 14px;
+    overflow-x: hidden;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* hero セクション */
+  #hero {
+    position: relative;
+  }
+
+  .hero-bg img {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-btn {
+    width: 40%;
+    height: auto;
+    top: 70%;
+    left: 30%;
+    transform: translateX(-50%);
+    border: solid 2px #f5f1ea;
+    border-radius: 20px;
+    padding: 12px 0;
+  }
+
+  .hero-btn-text1 {
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  .hero-btn-text2 {
+    font-size: 8px;
+  }
+
+  /* concept セクション */
+#concept {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  /* concept-1 */
+  .concept-1 {
+    height: auto;
+    padding: 40px 0;
+    position: relative;
+  }
+
+  .concept-1-text {
+    position: static;
+    width: 90%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .text-title {
+    font-size: 18px;
+    font-weight: 400;
+  }
+
+  .text-content {
+    font-size: 28px;
+    font-weight: 400;
+  }
+
+  img.background-1 {
+    display: none;
+  }
+
+  img.img-aroma-choice {
+    position: static;
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 20px;
+  }
+
+  /* concept-2 */
+  .concept-2 {
+    height: auto;
+    padding: 40px 0;
+    margin-top: 30px;
+  }
+
+  img.background-2 {
+    display: none;
+  }
+
+  img.img-aroma-two {
+    position: static;
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 20px;
+  }
+
+  .concept-2-text {
+    position: static;
+    width: 90%;
+    margin: 0 auto;
+    background-color: rgba(255,255,255,0.8);
+    border-radius: 10px;
+    padding: 20px;
+  }
+
+  .concept-2-text p {
+    font-size: 16px;
+    font-weight: 300;
+    padding: 10px 0;
+    white-space: normal; /* 折り返し可能に変更 */
+    line-height: 1.6;
+  }
+}
+
+  /* feature セクション */
+  .feature-title {
+    padding: 20px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature-title span.line {
+    display: none;
+  }
+
+  .feature-item-1,
+  .feature-item-2,
+  .feature-item-3 {
+    display: block;
+    margin: 40px 10px;
+    padding: 20px;
+  }
+
+  .feature-item-2 img {
+    transform: none;
+  }
+  .feature-item-3 img{
+    margin: 0 auto;
+    width: 50%;
+    height: auto;
+  }
+  .feature-item-3 .item-text{
+    margin:0 auto;
+}
+
+  .feature-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .item-heading {
+    font-size: 22px;
+    margin: 20px 0 10px 0;
+  }
+
+  .item-content {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  /* product-cta セクション */
+  #product-cta {
+    margin-bottom: 20px;
+  }
+
+  .product-cta-title {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .product-cta-title span.line {
+    display: none;
+  }
+
+  .product-cta-title-text {
+    padding: 20px;
+    width: 80%;
+    background-size: contain;
+    font-size: 16px;
+  }
+
+  .gradation-text-1,
+  .gradation-text-2 {
+    font-size: 16px;
+  }
+
+  .aroma-track {
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .aroma-item {
+    flex: 0 0 260px;
+    width: 260px;
+    height: auto;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .item-name {
+    font-size: 18px;
+  }
+
+  .item-price,
+  .item-description,
+  .item-page {
+    font-size: 14px;
+  }
+
+  .item-page {
+    padding: 10px 20px;
+  }
+
+  .cta-caption {
+    font-size: 24px;
+    padding: 20px;
+  }
+
+  .online-shop-btn {
+    font-size: 24px;
+    padding: 20px 40px;
+    border-width: 3px;
+  }
+
+  /* footer */
+  #footer {
+    padding: 20px 0;
+  }
+
+  .logo {
+    padding: 20px 0;
+  }
+
+  .sns-logo img {
+    width: 32px;
+    height: 32px;
+    margin: 0 8px;
+  }
+  .copytight {
+    font-size: 14px;
+    padding-top: 10px;
+  }
